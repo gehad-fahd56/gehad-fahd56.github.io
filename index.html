@@ -209,7 +209,7 @@ background:radial-gradient(ellipse at 30% 30%,#fff9 0,transparent 30%),radial-gr
 </style>
 <section id="about" class="lace"><div class="wrap ab">
   <div class="pic">
-    <div class="oval"><img class="me" src="img/gehad_cut.webp" alt="Gehad Fahd"></div>
+    <div class="oval"><img class="me" src="gehad_cut.webp" alt="Gehad Fahd"></div>
     <svg class="ovf" viewBox="0 0 400 500" aria-hidden="true">
       <ellipse cx="200" cy="250" rx="176" ry="226" fill="none" stroke="url(#gold)" stroke-width="20"/>
       <ellipse cx="200" cy="250" rx="164" ry="214" fill="none" stroke="#7f6029" stroke-width="1.5"/>
@@ -459,8 +459,8 @@ const ix=[
  {v:"spotlight",n:"Spotlight",d:"A lamp interaction: the light swings and reveals the word as it moves."},
  {v:"hydration",n:"Hydration",d:"A product landing page where the bottle drops into the scene between states."}
 ];
-const vid=(v,tall)=>`<div class="proto${tall?' tall':''}"><em>Prototype</em><video src="media/${v}.mp4" autoplay muted loop playsinline preload="metadata"></video></div>`;
-const card=p=>`<article class="prj"><svg class="rs a"><use href="#rose"/></svg><svg class="rs b"><use href="#rose"/></svg><div><div class="frame"><img src="img/c_${p.c}.jpg" alt="${p.n} cover" loading="lazy"></div>${p.u?`<a class="cs" href="${p.u}"><b>Bē</b>View Case Study ↗</a>`:`<span class="cs off">Case study coming soon</span>`}</div><div class="info"><p class="meta">${p.m}</p><h4>${p.n}</h4><div class="line serif">${p.l}</div><p>${p.d}</p><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><div class="pills">${p.t.map(x=>`<span>${x}</span>`).join('')}</div>${p.v?vid(p.v,p.tall):''}</div></article>`;
+const vid=(v,tall)=>`<div class="proto${tall?' tall':''}"><em>Prototype</em><video src="${v}.mp4" autoplay muted loop playsinline preload="metadata"></video></div>`;
+const card=p=>`<article class="prj"><svg class="rs a"><use href="#rose"/></svg><svg class="rs b"><use href="#rose"/></svg><div><div class="frame"><img src="c_${p.c}.jpg" alt="${p.n} cover" loading="lazy"></div>${p.u?`<a class="cs" href="${p.u}"><b>Bē</b>View Case Study ↗</a>`:`<span class="cs off">Case study coming soon</span>`}</div><div class="info"><p class="meta">${p.m}</p><h4>${p.n}</h4><div class="line serif">${p.l}</div><p>${p.d}</p><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><div class="pills">${p.t.map(x=>`<span>${x}</span>`).join('')}</div>${p.v?vid(p.v,p.tall):''}</div></article>`;
 document.getElementById('apps').innerHTML=apps.map(card).join('');
 document.getElementById('webs').innerHTML=webs.map(card).join('');
 document.getElementById('ix').innerHTML=ix.map(p=>`<div class="ixc">${vid(p.v)}<h4>${p.n}</h4><p>${p.d}</p></div>`).join('');
@@ -468,7 +468,7 @@ const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isInt
 document.querySelectorAll('video').forEach(v=>vo.observe(v));
 
 
-const C="img/canva/";
+const C="canva_";
 const cvs=[
  {id:"sk",m:"08 · Brand identity & social media · Canva",n:"Sukkar (سُكّر)",l:"Sweet moments, made fresh.",
   d:"A bilingual brand for a dessert and specialty-coffee café in Cairo, from the wordmark to a ready-to-post Instagram launch set.",
